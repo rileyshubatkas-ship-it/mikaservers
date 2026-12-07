@@ -1,0 +1,10 @@
+{
+  "name": "farm-hub-site",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

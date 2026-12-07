@@ -7,6 +7,6 @@ CREATE TABLE IF NOT EXISTS servers (
   players INTEGER,
   server_link TEXT,
   status TEXT NOT NULL DEFAULT 'active',
-  created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
   UNIQUE(channel_id, message_id)
 );

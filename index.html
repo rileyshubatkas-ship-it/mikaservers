@@ -7,24 +7,22 @@
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="brand">FARM<span>HUB</span></div>
-    <div class="sub">каталог серверов Tower of Hell</div>
-  </header>
-  <main>
-    <section class="intro">
-      <div class="eyebrow">ROBLOX · TOWER OF HELL</div>
-      <h1>Найди свой <span>сервер</span></h1>
-      <p>Свежие фарм- и саботёр-серверы из Telegram-канала.</p>
-      <div class="stats"><strong id="count">—</strong><small>серверов в каталоге</small></div>
+  <main class="wrap">
+    <header>
+      <div class="brand">FARM<span>HUB</span></div>
+      <p class="subtitle">каталог серверов Tower of Hell</p>
+    </header>
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Поиск серверов…" aria-label="Поиск серверов">
+      <div class="filters">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="farm">Фарм</button>
+        <button class="filter" data-filter="saboter">Саботёр</button>
+      </div>
     </section>
-    <section class="filters">
-      <button class="active" data-filter="all">Все</button>
-      <button data-filter="farm">Фарм</button>
-      <button data-filter="saboteur">Саботёр</button>
-    </section>
-    <section id="servers" class="servers"><div class="loading">Загружаем серверы…</div></section>
-    <footer>Источником новых публикаций является Telegram-канал @depfarm.</footer>
+    <div id="status" class="status">Загружаем серверы…</div>
+    <section id="servers" class="servers"></section>
+    <footer>Новые публикации появляются автоматически после подключения бота.</footer>
   </main>
   <script src="/app.js"></script>
 </body>
