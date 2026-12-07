@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FARM HUB — каталог серверов</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">FARM<span>HUB</span></div>
+    <div class="sub">каталог серверов Tower of Hell</div>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">ROBLOX · TOWER OF HELL</div>
+      <h1>Найди свой <span>сервер</span></h1>
+      <p>Свежие фарм- и саботёр-серверы из Telegram-канала.</p>
+      <div class="stats"><strong id="count">—</strong><small>серверов в каталоге</small></div>
+    </section>
+    <section class="filters">
+      <button class="active" data-filter="all">Все</button>
+      <button data-filter="farm">Фарм</button>
+      <button data-filter="saboteur">Саботёр</button>
+    </section>
+    <section id="servers" class="servers"><div class="loading">Загружаем серверы…</div></section>
+    <footer>Источником новых публикаций является Telegram-канал @depfarm.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
